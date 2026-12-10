@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Przymierze 2031 – Wiara • Suwerenność • Technologia</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; padding: 0; background: #f4f6f9; color: #1a202c; line-height: 1.6; }
+        header { background: #0f2342; color: #ffffff; padding: 60px 20px; text-align: center; border-bottom: 5px solid #c53030; }
+        header h1 { margin: 0; font-size: 2.5em; letter-spacing: 2px; }
+        header p { font-size: 1.2em; color: #e2e8f0; margin-top: 10px; }
+        .btn { display: inline-block; background: #c53030; color: #fff; padding: 14px 28px; text-decoration: none; font-weight: bold; border-radius: 5px; margin-top: 20px; }
+        .container { max-width: 900px; margin: 40px auto; padding: 0 20px; }
+        .card { background: #ffffff; padding: 25px; margin-bottom: 20px; border-radius: 8px; box-shadow: 0 2px 6px rgba(0,0,0,0.08); border-left: 5px solid #0f2342; }
+        .card h3 { margin-top: 0; color: #0f2342; }
+        .form-box { background: #0f2342; color: #ffffff; padding: 35px; border-radius: 8px; margin-top: 40px; }
+        .form-box input, .form-box select, .form-box textarea { width: 100%; padding: 12px; margin: 8px 0 16px; border: none; border-radius: 4px; box-sizing: border-box; }
+        .form-box button { background: #d69e2e; color: #0f2342; font-weight: bold; padding: 15px 30px; border: none; border-radius: 4px; cursor: pointer; font-size: 1.1em; width: 100%; }
+        footer { text-align: center; padding: 30px; font-size: 0.9em; color: #4a5568; }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>PRZYMIERZE 2031</h1>
+    <p>Wiara • Suwerenność • Technologia</p>
+    <p style="max-width: 650px; margin: 15px auto 0; font-size: 1em;">Budujemy Polskę zakorzenioną w wartościach chrześcijańskich, uzbrojoną we własny atom i napędzaną polską sztuczną inteligencją oraz robotyką.</p>
+    <a href="#dolacz" class="btn">Dołącz do Przymierza 2031</a>
+</header>
+
+<div class="container">
+    <div class="card">
+        <h3>Dlaczego Przymierze 2031?</h3>
+        <p><strong>„Przymierze”</strong> to trwała umowa społeczna ludzi wiary, nauki i odpowiedzialności za państwo. <strong>„2031”</strong> to horyzont jednej pełnej kadencji po wyborach w 2027 roku, moment wejścia Polski do grona 20 największych gospodarek świata oraz stulecie przesłania Miłosierdzia Bożego (1931–2031).</p>
+    </div>
+
+    <h2 style="text-align: center; color: #0f2342; margin: 40px 0 20px;">6 Filarów Silnej Polski</h2>
+
+    <div class="card">
+        <h3>1. Wiara katolicka jako fundament wspólnoty</h3>
+        <p>Katolicka nauka społeczna drogowskazem dla prawa, ochrona życia i rodziny, pierwszeństwo rodziców w wychowaniu oraz przyjazna współpraca państwa i Kościoła.</p>
+    </div>
+
+    <div class="card">
+        <h3>2. Suwerenny arsenał jądrowy, armia i robotyka obronna</h3>
+        <p>Pozyskanie własnej broni nuklearnej pod wyłączną kontrolą Polski, 500-tysięczna armia oraz masowa produkcja autonomicznych robotów bojowych, dronów i systemów rakietowych.</p>
+    </div>
+
+    <div class="card">
+        <h3>3. Państwo napędzane polską AI i robotyką</h3>
+        <p>Rozwój krajowych modeli Bielik i Perun, koniec biurokracji i masowa robotyzacja prowadząca do społeczeństwa czasu wolnego, silnej rodziny i twórczości (wyrok zawsze wydaje człowiek).</p>
+    </div>
+
+    <div class="card">
+        <h3>4. Praworządność i ochrona Konstytucji</h3>
+        <p>Pełne uznanie legalnego Trybunału Konstytucyjnego, rozliczenie bezprawia zapoczątkowanego przez PiS w 2015 roku, niezawisłe sądy i stabilne prawo chroniące własność prywatną.</p>
+    </div>
+
+    <div class="card">
+        <h3>5. Odporność cywilizacyjna i surowce</h3>
+        <p>Miks energetyczny oparty na atomie i własnym węglu, masowe sadzenie lasów, retencja wodna, ochrona wybrzeża, sieć schronów oraz pełna samowystarczalność żywnościowa.</p>
+    </div>
+
+    <div class="card">
+        <h3>6. Suwerenne finanse i Dywidenda Technologiczna</h3>
+        <p>Oszczędności z wdrożenia AI, podatek cyfrowy od gigantów, przetwórstwo polskich surowców krytycznych (miedzi, srebra, renu, helu), Obligacje Obywatelskie oraz Narodowy Fundusz Dywidendy Technologicznej.</p>
+    </div>
+
+    <div class="form-box" id="dolacz">
+        <h2 style="margin-top: 0;">Dołącz do zespołu Przymierza 2031</h2>
+        <p>Szukamy liderów powiatowych, wolontariuszy i ekspertów. Wypełnij formularz, a skontaktujemy się z Tobą.</p>
+        <form action="https://formsubmit.co" method="POST">
+            <label>Imię i nazwisko:</label>
+            <input type="text" name="imie" required placeholder="Jan Kowalski">
+            
+            <label>Adres e-mail:</label>
+            <input type="email" name="email" required placeholder="jan@example.pl">
+            
+            <label>Województwo i powiat:</label>
+            <input type="text" name="region" required placeholder="np. pomorskie, powiat pucki">
+            
+            <label>W czym chcesz pomóc?</label>
+            <select name="rola">
+                <option value="Wolontariat i zbiórka podpisów">Wolontariat i zbiórka podpisów</option>
+                <option value="Koordynator powiatowy">Koordynator powiatowy</option>
+                <option value="Wsparcie eksperckie (prawo, AI, energetyka, finanse)">Wsparcie eksperckie</option>
+                <option value="Media społecznościowe i grafika">Media społecznościowe i grafika</option>
+            </select>
+            
+            <label style="font-size: 0.85em; display: block; margin-bottom: 15px;">
+                <input type="checkbox" required style="width: auto; margin-right: 8px;">
+                Wyrażam zgodę na przetwarzanie moich danych osobowych w celu kontaktu organizacyjnego w ramach inicjatywy Przymierze 2031.
+            </label>
+            
+            <button type="submit">Wyślij zgłoszenie</button>
+        </form>
+    </div>
+</div>
+
+<footer>
+    &copy; 2026 Przymierze 2031 | Kontakt: 1grzegorzpio@google.com
+</footer>
+
+</body>
+</html>
